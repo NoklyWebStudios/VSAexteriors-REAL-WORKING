@@ -1,0 +1,569 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>VSA Roofing and Siding | Roofing & Siding Services in Greer, SC</title>
+    <meta name="description" content="VSA Roofing and Siding provides professional roofing and siding services in Greer, SC and surrounding areas. Contact us for a free quote.">
+    
+    <meta property="og:title" content="VSA Roofing and Siding | Greer, SC">
+    <meta property="og:description" content="Professional roofing and siding solutions for homeowners in Greer, SC. Quality workmanship, fair pricing, and dependable service.">
+    <meta property="og:type" content="website">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RoofingContractor",
+      "name": "VSA Roofing and Siding",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "818 Pennypacker Ct",
+        "addressLocality": "Greer",
+        "addressRegion": "SC",
+        "postalCode": "29650"
+      },
+      "telephone": "+18647062726",
+      "openingHours": "Mo,Tu,We,Th,Fr 07:00-19:00",
+      "areaServed": "Greer, SC"
+    }
+    </script>
+
+    <style>
+        /* CSS VARIABLES FOR PREMIUM THEME */
+        :root {
+            --primary-blue: #1e3a8a; /* Deep Trust Blue */
+            --secondary-blue: #3b82f6; 
+            --accent-dark: #111827; /* Rich black/dark slate for CTA */
+            --accent-hover: #000000; /* Pure black on hover */
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        /* RESET & BASE */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { color: var(--text-dark); background-color: var(--bg-light); line-height: 1.6; padding-bottom: 70px; /* Space for mobile bar */ }
+        @media (min-width: 769px) { body { padding-bottom: 0; } }
+        
+        img { max-width: 100%; height: auto; border-radius: 8px; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+
+        /* TYPOGRAPHY */
+        h1, h2, h3 { font-weight: 800; color: var(--text-dark); margin-bottom: 1rem; }
+        h1 { font-size: 2.5rem; line-height: 1.2; }
+        h2 { font-size: 2.25rem; text-align: center; }
+        h3 { font-size: 1.25rem; }
+        p { color: var(--text-muted); margin-bottom: 1rem; }
+        
+        /* BUTTONS */
+        .btn {
+            display: inline-block; padding: 14px 28px; font-weight: 600; border-radius: 8px;
+            text-align: center; cursor: pointer; transition: var(--transition); border: none; font-size: 1rem;
+        }
+        .btn-primary { background: var(--accent-dark); color: var(--white); box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); }
+        .btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3); }
+        .btn-secondary { background: var(--white); color: var(--primary-blue); border: 2px solid var(--white); }
+        .btn-secondary:hover { background: transparent; color: var(--white); }
+        .btn-outline { border: 2px solid var(--primary-blue); color: var(--primary-blue); }
+        .btn-outline:hover { background: var(--primary-blue); color: var(--white); }
+
+        /* NAVIGATION */
+        nav.navbar {
+            background: var(--white); position: fixed; width: 100%; top: 0; z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05); display: flex; justify-content: space-between;
+            align-items: center; padding: 1rem 5%; height: 80px;
+        }
+        .logo { font-size: 1.5rem; font-weight: 800; color: var(--primary-blue); display: flex; align-items: center; gap: 10px; }
+        .nav-links { display: flex; gap: 2rem; align-items: center; }
+        .nav-links a { font-weight: 600; color: var(--text-muted); transition: var(--transition); }
+        .nav-links a:hover { color: var(--primary-blue); }
+        .hamburger { display: none; font-size: 1.8rem; cursor: pointer; color: var(--primary-blue); }
+
+        /* HERO SECTION */
+        .hero {
+            margin-top: 80px; padding: 6rem 5%; background: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80') center/cover;
+            color: var(--white); text-align: center; min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: center;
+        }
+        .hero h1 { color: var(--white); margin-bottom: 1.5rem; max-width: 900px; }
+        .hero p { color: #cbd5e1; font-size: 1.2rem; max-width: 700px; margin-bottom: 2.5rem; }
+        .hero-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem; }
+        .trust-statement { font-size: 0.9rem; font-weight: 600; color: #cbd5e1; display: flex; align-items: center; justify-content: center; gap: 15px; flex-wrap: wrap; }
+
+        /* SECTIONS COMMON */
+        section { padding: 5rem 5%; }
+        .section-header { text-align: center; margin-bottom: 3rem; }
+        
+        /* SERVICES (Cards) */
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .card {
+            background: var(--white); padding: 2.5rem 2rem; border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05); transition: var(--transition);
+            border: 1px solid #e2e8f0; display: flex; flex-direction: column;
+        }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); border-color: var(--secondary-blue); }
+        .card-icon { font-size: 2.5rem; color: var(--secondary-blue); margin-bottom: 1.5rem; }
+        .card .btn-outline { margin-top: auto; align-self: flex-start; }
+
+        /* WHY CHOOSE US */
+        .why-us { background: var(--white); }
+        .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+        .feature-item { display: flex; gap: 1rem; align-items: flex-start; }
+        .feature-item i { font-size: 1.5rem; color: var(--accent-dark); background: #f1f5f9; padding: 15px; border-radius: 50%; }
+
+        /* REVIEWS */
+        .reviews { background: var(--bg-light); }
+        .review-card { background: var(--white); padding: 2rem; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .stars { color: #fbbf24; font-size: 1.2rem; margin-bottom: 1rem; }
+        .review-text { font-style: italic; margin-bottom: 1rem; }
+        .review-author { font-weight: 600; color: var(--primary-blue); }
+        .review-themes { text-align: center; margin-top: 3rem; font-weight: 600; color: var(--primary-blue); word-spacing: 10px; }
+
+        /* ABOUT & CONTACT */
+        .split-section { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+        .contact-info { background: var(--primary-blue); color: var(--white); padding: 3rem; border-radius: 12px; }
+        .contact-info h3, .contact-info p { color: var(--white); }
+        .contact-item { display: flex; align-items: center; gap: 15px; margin-bottom: 1.5rem; font-size: 1.1rem; }
+        .contact-item i { font-size: 1.5rem; color: var(--white); }
+
+        /* FOOTER */
+        footer { background: var(--text-dark); color: var(--white); padding: 4rem 5% 2rem; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+        footer h3 { color: var(--white); }
+        footer p, footer a { color: #94a3b8; transition: var(--transition); }
+        footer a:hover { color: var(--white); }
+        .copyright { text-align: center; padding-top: 2rem; border-top: 1px solid #334155; color: #94a3b8; }
+
+        /* MOBILE BOTTOM BAR */
+        .mobile-bottom-bar {
+            display: none; position: fixed; bottom: 0; left: 0; width: 100%;
+            background: var(--white); box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+            z-index: 999;
+        }
+        .mobile-bottom-bar a { flex: 1; text-align: center; padding: 15px 0; font-weight: 600; font-size: 1rem; }
+        .m-call { background: var(--white); color: var(--primary-blue); border-top: 2px solid #e2e8f0; }
+        .m-quote { background: var(--accent-dark); color: var(--white); border-top: 2px solid var(--accent-dark); }
+
+        /* QUOTE MODAL */
+        .modal-overlay {
+            display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.6); z-index: 2000; justify-content: center; align-items: center; padding: 1rem;
+        }
+        .modal-overlay.active { display: flex; }
+        .modal-content {
+            background: var(--white); padding: 2.5rem; border-radius: 12px; width: 100%; max-width: 600px;
+            max-height: 90vh; overflow-y: auto; position: relative;
+        }
+        .close-modal { position: absolute; top: 1.5rem; right: 1.5rem; font-size: 1.5rem; cursor: pointer; color: var(--text-muted); }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label { display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--text-dark); }
+        .form-control { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 1rem; }
+        .form-control:focus { outline: none; border-color: var(--secondary-blue); box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1); }
+        .checkbox-group { display: flex; gap: 10px; align-items: flex-start; }
+        .checkbox-group input { margin-top: 5px; width: 18px; height: 18px; }
+        .checkbox-group label { font-weight: 400; font-size: 0.9rem; }
+        
+        #success-message { display: none; text-align: center; padding: 2rem 0; color: #166534; }
+        #success-message i { font-size: 3rem; margin-bottom: 1rem; }
+
+        /* MEDIA QUERIES */
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.8rem; }
+            .nav-links {
+                display: none; position: absolute; top: 80px; left: 0; width: 100%;
+                background: var(--white); flex-direction: column; padding: 2rem;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.05); gap: 1.5rem; text-align: center;
+            }
+            .nav-links.active { display: flex; }
+            .hamburger { display: block; }
+            .hero { padding: 4rem 5%; }
+            .split-section { grid-template-columns: 1fr; gap: 2rem; }
+            .mobile-bottom-bar { display: flex; }
+            .desktop-quote-btn { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <i class="fa-solid fa-house-chimney"></i> VSA Roofing
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#contact">Contact</a>
+            <button class="btn btn-primary desktop-quote-btn" onclick="openQuoteModal()">Get a Free Quote</button>
+        </div>
+        <div class="hamburger" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>Reliable Roofing & Siding Services You Can Trust</h1>
+        <p>Professional roofing and siding solutions for homeowners in Greer, SC and surrounding areas. Quality workmanship, fair pricing, and dependable service.</p>
+        <div class="hero-btns">
+            <button class="btn btn-primary" onclick="openQuoteModal()">Get a Free Quote</button>
+            <a href="tel:8647062726" class="btn btn-secondary"><i class="fa-solid fa-phone"></i> Call (864) 346-5494</a>
+        </div>
+        <div class="trust-statement">
+            <span><i class="fa-solid fa-check-circle"></i> Local Service</span>
+            <span><i class="fa-solid fa-check-circle"></i> Quality Workmanship</span>
+            <span><i class="fa-solid fa-check-circle"></i> Fair Pricing</span>
+        </div>
+    </header>
+
+    <section id="services">
+        <div class="section-header">
+            <h2>Our Services</h2>
+            <p>Comprehensive exterior solutions to protect and enhance your home.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <i class="fa-solid fa-roofing card-icon"></i>
+                <h3>Roofing Services</h3>
+                <p>Professional roofing installation, repair, and maintenance solutions designed to protect your home.</p>
+                <button class="btn btn-outline" onclick="openQuoteModal()">Get a Quote</button>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-house card-icon"></i>
+                <h3>Siding Services</h3>
+                <p>Quality siding installation and repair to improve your home's appearance, protection, and curb appeal.</p>
+                <button class="btn btn-outline" onclick="openQuoteModal()">Get a Quote</button>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-hammer card-icon"></i>
+                <h3>Roof Repairs</h3>
+                <p>Fast, dependable repairs for roofing issues and damage before they become major problems.</p>
+                <button class="btn btn-outline" onclick="openQuoteModal()">Get a Quote</button>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-screwdriver-wrench card-icon"></i>
+                <h3>Siding Repairs</h3>
+                <p>Repair damaged, loose, bowed, or problematic siding and restore your home's exterior.</p>
+                <button class="btn btn-outline" onclick="openQuoteModal()">Get a Quote</button>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-paint-roller card-icon"></i>
+                <h3>Exterior Home Repairs</h3>
+                <p>Solutions for exterior issues that affect the appearance and protection of your home.</p>
+                <button class="btn btn-outline" onclick="openQuoteModal()">Get a Quote</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us">
+        <div class="section-header">
+            <h2>Why Choose VSA Roofing and Siding</h2>
+            <p>We are committed to delivering the best experience for homeowners in the Greer area.</p>
+        </div>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <i class="fa-solid fa-medal"></i>
+                <div>
+                    <h3>Quality Workmanship</h3>
+                    <p>We take pride in doing the job right the first time.</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+                <div>
+                    <h3>Fair & Reasonable Pricing</h3>
+                    <p>Transparent quotes with no hidden fees.</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-stopwatch"></i>
+                <div>
+                    <h3>Responsive Service</h3>
+                    <p>We communicate clearly and arrive on time.</p>
+                </div>
+            </div>
+            <div class="feature-item">
+                <i class="fa-solid fa-map-location-dot"></i>
+                <div>
+                    <h3>Local Service</h3>
+                    <p>Proudly serving our neighbors in Greer and nearby communities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="split-section">
+        <div>
+            <h2>Local Service. Quality Work.<br>Peace of Mind.</h2>
+            <p>VSA Roofing and Siding helps homeowners address roofing and siding needs with dependable service, quality workmanship, and fair pricing.</p>
+            <p>Whether it's a siding repair, roof issue, or larger exterior project, the goal is to provide homeowners with professional service and results they can feel confident about.</p>
+            <br>
+            <h3>Service Area</h3>
+            <p><i class="fa-solid fa-location-dot" style="color: var(--accent-dark);"></i> Serving Greer, SC and surrounding areas.</p>
+        </div>
+        <div>
+            <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Home with beautiful siding and roof">
+        </div>
+    </section>
+
+    <section id="reviews" class="reviews">
+        <div class="section-header">
+            <h2>What Our Customers Say</h2>
+            <p>Real feedback from homeowners in our community.</p>
+        </div>
+        <div class="grid-3">
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"This company has done work for me twice. Once in 2022 and again in 2025. They do excellent work at a reasonable price. The 2025 work was to fix various siding issues that I’ve had since I moved into my house years ago."</p>
+                <p class="review-author">— Local Guide Review</p>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"I had a small repair on my vinyl siding that was bowed off the side of my house. They came quickly and gave me a fair price. They did a great job."</p>
+                <p class="review-author">— Penny Hamilton</p>
+            </div>
+            <div class="review-card">
+                <div class="stars">★★★★★</div>
+                <p class="review-text">"VSA did a great job on the siding on my grandmother's house! It looks awesome!"</p>
+                <p class="review-author">— Ash McAlister</p>
+            </div>
+        </div>
+        <div class="review-themes">
+            RESPONSIVENESS • QUALITY • PROFESSIONALISM • FAIR PRICING
+        </div>
+    </section>
+
+    <section id="contact" class="split-section">
+        <div class="contact-info">
+            <h2>Contact Us</h2>
+            <p>Ready to start your project or need a repair? Reach out to us today.</p>
+            <br>
+            <div class="contact-item">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <strong>VSA Roofing and Siding</strong><br>
+                    818 Pennypacker Ct<br>
+                    Greer, SC 29650
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <strong>Phone</strong><br>
+                    <a href="tel:8647062726">(864) 346-5494</a>
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fa-solid fa-clock"></i>
+                <div>
+                    <strong>Business Hours</strong><br>
+                    Mon–Fri: 7:00 AM – 7:00 PM<br>
+                    Sat & Sun: Closed
+                </div>
+            </div>
+            <br>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                <a href="tel:8647062726" class="btn btn-secondary">Call Now</a>
+                <button class="btn btn-primary" onclick="openQuoteModal()" style="border: 2px solid var(--accent-dark)">Request a Free Quote</button>
+            </div>
+        </div>
+        <div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3264.423984606279!2d-82.261895!3d34.939223!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88582ea8910b42c1%3A0xc31e4afc51125211!2s818%20Pennypacker%20Ct%2C%20Greer%2C%20SC%2029650!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="450" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <div style="margin-top: 1rem; text-align: center;">
+                <a href="https://maps.google.com/?q=818+Pennypacker+Ct,+Greer,+SC+29650" target="_blank" class="btn btn-outline" style="width: 100%;">Get Directions</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3 style="display: flex; align-items: center; gap: 10px;"><i class="fa-solid fa-house-chimney"></i> VSA Roofing</h3>
+                <p>Professional roofing and siding solutions in Greer, SC.</p>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul style="display: flex; flex-direction: column; gap: 10px;">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>818 Pennypacker Ct<br>Greer, SC 29650</p>
+                <p><a href="tel:8647062726">(864) 346-5494</a></p>
+                <p style="margin-top: 10px;"><a href="#" style="text-decoration: underline;">Privacy Policy</a></p>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2026 VSA Roofing and Siding. All Rights Reserved.
+        </div>
+    </footer>
+
+    <div class="mobile-bottom-bar">
+        <a href="tel:8647062726" class="m-call"><i class="fa-solid fa-phone"></i> Call Now</a>
+        <a href="#" class="m-quote" onclick="openQuoteModal()"><i class="fa-solid fa-clipboard-list"></i> Free Quote</a>
+    </div>
+
+    <div class="modal-overlay" id="quoteModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeQuoteModal()">×</span>
+            
+            <div id="form-container">
+                <h2 style="font-size: 1.8rem;">Request a Free Quote</h2>
+                <p>Fill out the form below and we will contact you shortly.</p>
+                
+                <form id="quoteForm">
+                    <div class="form-group">
+                        <label>Full Name *</label>
+                        <input type="text" class="form-control" name="fullName" required>
+                    </div>
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+                        <div class="form-group">
+                            <label>Phone Number *</label>
+                            <input type="tel" class="form-control" name="phone" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address *</label>
+                            <input type="email" class="form-control" name="email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Property Address *</label>
+                        <input type="text" class="form-control" name="address" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Service Needed *</label>
+                        <select class="form-control" name="service" required>
+                            <option value="">-- Select a Service --</option>
+                            <option value="Roofing">Roofing</option>
+                            <option value="Siding">Siding</option>
+                            <option value="Roof Repair">Roof Repair</option>
+                            <option value="Siding Repair">Siding Repair</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Preferred Contact Method</label>
+                        <select class="form-control" name="contactMethod">
+                            <option value="Phone">Phone</option>
+                            <option value="Text">Text</option>
+                            <option value="Email">Email</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Brief Description of Project</label>
+                        <textarea class="form-control" name="description" rows="3"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Upload Photo (Optional)</label>
+                        <input type="file" class="form-control" name="photo" accept="image/*">
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="consent" required>
+                        <label for="consent">I agree to be contacted by VSA Roofing and Siding regarding this quote request via the methods provided above. *</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem;" id="submitBtn">Request My Free Quote</button>
+                </form>
+            </div>
+
+            <div id="success-message">
+                <i class="fa-solid fa-circle-check"></i>
+                <h2>Thank You!</h2>
+                <p>Your quote request has been received. VSA Roofing and Siding will review your request and contact you as soon as possible.</p>
+                <button class="btn btn-secondary" style="margin-top: 1.5rem;" onclick="closeQuoteModal()">Close Window</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* --- UI INTERACTIONS --- */
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        const modal = document.getElementById('quoteModal');
+        const formContainer = document.getElementById('form-container');
+        const successMessage = document.getElementById('success-message');
+        const quoteForm = document.getElementById('quoteForm');
+
+        function openQuoteModal() {
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent background scrolling
+        }
+
+        function closeQuoteModal() {
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+            // Reset form for future use
+            setTimeout(() => {
+                formContainer.style.display = 'block';
+                successMessage.style.display = 'none';
+                quoteForm.reset();
+            }, 500);
+        }
+
+        // Close modal if user clicks outside the box
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) closeQuoteModal();
+        });
+
+
+        /* --- LEAD DELIVERY CONFIGURATION & LOGIC --- */
+        
+        // IMPORTANT: Replace the empty strings below with your actual connection keys/URLs.
+        // For a static site, a service like Formspree.io, Web3Forms, or a Zapier Webhook is standard.
+        const CONFIG = {
+            BUSINESS_EMAIL: "", 
+            BUSINESS_PHONE: "",
+            CRM_WEBHOOK_URL: "https://formspree.io/f/YOUR_FORM_ID_HERE" // <-- ADD YOUR ENDPOINT HERE
+        };
+
+        quoteForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const submitBtn = document.getElementById('submitBtn');
+            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+            submitBtn.disabled = true;
+
+            // Collect FormData
+            const formData = new FormData(quoteForm);
+            
+            try {
+                // If you have a real webhook configured, uncomment the fetch call below:
+                /*
+                const response = await fetch(CONFIG.CRM_WEBHOOK_URL, {
+                    method: 'POST',
+                    body: formData,
+                    headers: { 'Accept': 'application/json' }
+                });
+                if (!response.ok) throw new Error("Network response was not ok");
+                */
+
+                // SIMULATING NETWORK DELAY FOR DEMONSTRATION
+                await new Promise(resolve => setTimeout(resolve, 1000));
+
+                // Success UI Change
+                formContainer.style.display = 'none';
+                successMessage.style.display = 'block';
+                
+            } catch (error) {
+                alert("There was an error sending your request. Please call us directly at (864) 346-5494.");
+            } finally {
+                submitBtn.innerHTML = 'Request My Free Quote';
+                submitBtn.disabled = false;
+            }
+        });
+    </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"e3c1c9af36de41759418005494a48906","r":1}' crossorigin="anonymous"></script>
+</body>
+</html>
